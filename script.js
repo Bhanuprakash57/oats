@@ -1,7 +1,7 @@
 // ===== Crazy Calories – script.js =====
 
 // 1. WhatsApp number (country code + number, no + or spaces)
-const WHATSAPP_NUMBER = "919704496118";
+const WHATSAPP_NUMBER = "919247456113";
 
 function waURL(msg) {
   return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg || "Hi Crazy Calories!");
